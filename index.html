@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto final</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Energía renovables en Colombia</h1>
+        <p>Pagina que describe las principales fuentes de energia renovables del pais.</p>
+    </header>
+
+    <!-- Galería de imágenes con enlaces -->
+    <section class="imagenes">
+        <figure>
+            <a href="#hidroelectrica">
+                <img src="energia hidroelectrica.jfif" alt="Energía Hidroeléctrica">
+            </a>
+            <figcaption>Energía Hidroeléctrica</figcaption>
+        </figure>
+        <figure>
+            <a href="#solar">
+                <img src="energia solar.jfif" alt="Energía Solar">
+            </a>
+            <figcaption>Energía Solar</figcaption>
+        </figure>
+        <figure>
+            <a href="#eolica">
+                <img src="energia eolica.jpg" alt="Energía Eólica">
+            </a>
+            <figcaption>Energía Eólica</figcaption>
+        </figure>
+    </section>
+
+    <!-- Gráfico -->
+    <section class="grafico">
+        <h2>Uso de Energías Renovables en Colombia</h2>
+        <canvas id="graficoEnergias"></canvas>
+        <p><a href="#infoExtra" class="enlace-info">Saber más...</a></p>
+    </section>
+
+    <!-- Calculadora -->
+    <section class="calculadora">
+        <h2>Calculadora de Consumo y Emisiones</h2>
+        <label for="consumoMensual">Consumo mensual (kWh):</label>
+        <input type="number" id="consumoMensual" placeholder="Ej: 300">
+        <button onclick="calcular()">Calcular</button>
+        <p id="resultado"></p>
+    </section>
+
+    <!-- Información adicional general -->
+    <section id="infoExtra" class="info-extra">
+        <h2>Crecimiento de las Energías Renovables en Colombia</h2>
+        <p>
+            En 2025, las energías renovables no convencionales (FNCER) en Colombia experimentarán un notable aumento del 35%, 
+            con la puesta en marcha de 19 nuevos proyectos que sumarán 2.550 megavatios (MW) de capacidad según datos de SER Colombia. 
+            Este crecimiento representa una importante contribución al sistema eléctrico del país, equivalente al consumo de 6,8 millones 
+            de colombianos, lo que corresponde a aproximadamente el 12% de la capacidad total de generación de electricidad del país.
+        </p>
+    </section>
+
+    <!-- Secciones descriptivas de cada energía -->
+    <section id="hidroelectrica" class="info-extra">
+        <h2>💧 Energía Hidroeléctrica</h2>
+        <p>
+            Se genera a partir del movimiento del agua, generalmente en ríos o embalses. 
+            Las centrales hidroeléctricas utilizan turbinas para convertir la energía cinética del agua en electricidad. 
+            Es eficiente y renovable, aunque puede tener impactos ambientales si no se gestiona adecuadamente.
+        </p>
+    </section>
+
+    <section id="solar" class="info-extra">
+        <h2>☀️ Energía Solar</h2>
+        <p>
+            Proviene de la radiación del sol. Se aprovecha mediante paneles solares que transforman la luz solar en electricidad o calor. 
+            Es una fuente abundante, sostenible y cada vez más accesible.
+        </p>
+    </section>
+
+    <section id="eolica" class="info-extra">
+        <h2>🌬️ Energía Eólica</h2>
+        <p>
+            Es la energía que se obtiene del viento. Se captura mediante aerogeneradores que convierten la fuerza del aire en electricidad. 
+            Es limpia, renovable y no produce emisiones contaminantes.
+        </p>
+    </section>
+
+    <footer>
+        <p>Proyecto final TALENTO TECH 2025 - Energías Renovables en Colombia</p>
+    </footer>
+
+    <script src="datos.js"></script>
+</body>
+</html>

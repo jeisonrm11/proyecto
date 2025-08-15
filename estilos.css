@@ -1,0 +1,159 @@
+/* ===== Estilos Generales ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #006994;
+    color: white;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+    text-align: center; /* Asegura centrado */
+}
+
+/* ===== Sección de Imágenes ===== */
+.imagenes {
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    flex-wrap: wrap;
+    gap: 20px; /* Espacio entre imágenes */
+    margin: 20px 0;
+}
+
+figure {
+    text-align: center; /* Centra el título y la imagen */
+    margin: 0;
+}
+
+.imagenes img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover; /* Mantiene proporción recortando exceso */
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto; /* Centra la imagen dentro del figure */
+}
+
+figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ===== Gráfico ===== */
+.grafico {
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== Calculadora ===== */
+.calculadora {
+    margin: 20px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.calculadora input {
+    padding: 10px;
+    margin: 10px;
+    width: 80%;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #006994;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #004d66;
+}
+
+/* ===== Footer ===== */
+footer {
+    background-color: #006994;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Enlace "Saber más..." */
+.enlace-info {
+    color: #006994;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.enlace-info:hover {
+    text-decoration: underline;
+}
+
+/* Estilo para la sección de información adicional */
+.info-extra {
+    background-color: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+    text-align: justify;
+}
+
+.info-extra h2 {
+    text-align: center;
+    color: #006994;
+}
+
+/* Galería de imágenes */
+.imagenes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 20px 0;
+}
+
+figure {
+    text-align: center;
+    margin: 0;
+}
+
+.imagenes img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    transition: transform 0.3s ease;
+}
+
+.imagenes a:hover img {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+    text-align: center;
+}
